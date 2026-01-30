@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rahul Pardeshi Frontend Developer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./stylesheet.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">Rahul</div>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#resume" class="nav-link">Resume</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <!-- Hamburger -->
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+    <section>
+        <header class="hero">
+            <img src="./images/download.jpg" alt="Rahul Pardeshi">
+            <div class="header-text">
+                <h1>Mr. Rahul Pardeshi</h1>
+                <p class="subtitle">Python Fullstack Developer</p>
+                <p class="tech">Frontend Developer | React | JavaScript | HTML | CSS</p>
+            </div>
+        </header>
+    </section>
+
+    <section id="about" class="about">
+        <h2>About Me</h2>
+        <p>
+            I am a passionate Frontend Developer with a strong foundation in HTML, CSS,
+            JavaScript, and React.js. I enjoy building clean, responsive, and user-friendly
+            web applications.
+        </p>
+
+        <p>
+            I have worked on multiple projects such as a Movie Booking App, Netflix UI Clone,
+            and personal portfolio websites. I focus on writing clean code, creating smooth
+            user experiences, and learning new technologies.
+        </p>
+
+        <p>
+            I am actively looking for frontend internship or junior developer opportunities
+            at small startups where I can contribute, learn from real projects, and grow as
+            a developer.
+        </p>
+    </section>
+
+    <section id="skills" class="skills-section">
+        <h2>Skills</h2>
+
+        <div class="skills-grid">
+            <div class="skill-card">
+                <h3>Frontend</h3>
+                <p>HTML5, CSS3, JavaScript (ES6+), React.js</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>UI & Styling</h3>
+                <p>Bootstrap, Tailwind CSS, Responsive Design</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Backend Basics</h3>
+                <p>Node.js, Express.js, REST APIs, JSON, Postman</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Tools</h3>
+                <p>Git, GitHub, VS Code, Chrome DevTools</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>AI Tools</h3>
+                <p>ChatGPT, GitHub Copilot, Figma AI, Canva AI</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Other Skills</h3>
+                <p>Problem Solving, Debugging, Clean Code</p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="projects">
+            <div class="card">
+                <img src="./images/movie-ticket.png" alt="Project">
+                <div class="card-content">
+                    <h3>Movie Booking App</h3>
+                    <p>React-based movie booking app with seat, date & time selection.</p>
+                    <a href="https://book-ticket-9cb99a.netlify.app/">Live Demo →</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="./images/hospitl-project.png" alt="Project">
+                <div class="card-content">
+                    <h3>Hospital Web Site</h3>
+                    <p>style homepage UI using HTML, CSS & JavaScript.</p>
+                    <a href="https://fabulous-marshmallow-b2aa3d.netlify.app/">Live Demo →</a>
+                    <!-- <a href="https://fabulous-marshmallow-b2aa3d.netlify.app/">Live Demo →</a> -->
+
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="./images/Portfolio-site.png" alt="Project">
+                <div class="card-content">
+                    <h3>Portfolio Website</h3>
+                    <p>Responsive personal portfolio website.</p>
+                    <a href="#">Live Demo →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="resume">
+        <h2>Resume</h2>
+        <div class="container-resume">
+            <div class="top">
+                <div>
+                    <h1>Rahul Pardeshi</h1>
+                    <p>Frontend Developer (React | JavaScript | HTML | CSS)</p>
+                </div>
+                <div>
+                    <p>Email: rahulpardeshi8669@email.com</p>
+                    <p>GitHub: github.com/rahulpardeshi</p>
+                    <p>LinkedIn: linkedin.com/in/rahulpardeshi</p>
+                    <p>Contac: +91 8669402411</p>
+                </div>
+            </div>
+
+            <h3 class="resume-heding">Profile</h3>
+            <p>
+                Passionate frontend developer with hands-on experience in building responsive,
+                user-friendly web applications using modern technologies. Interested in working
+                with startups and learning through real-world projects.
+            </p>
+
+            <h3 class="resume-heding">Skills</h3>
+            <span class="badge">HTML5</span>
+            <span class="badge">CSS3</span>
+            <span class="badge">JavaScript (ES6+)</span>
+            <span class="badge">React.js</span>
+            <span class="badge">Bootstrap</span>
+            <span class="badge">Git & GitHub</span>
+
+            <h3 class="resume-heding">Projects</h3>
+            <h3>Movie Booking App (React)</h3>
+            <ul>
+                <li>Movie listing with booking modal</li>
+                <li>Seat selection (minimum 1), date & time picker</li>
+                <li>Built using React Hooks & Bootstrap</li>
+            </ul>
+
+            <h3>Netflix UI Clone</h3>
+            <ul>
+                <li>Netflix-style homepage UI</li>
+                <li>Responsive layout using HTML, CSS & JavaScript</li>
+            </ul>
+
+            <h3>Personal Portfolio Website</h3>
+            <ul>
+                <li>Modern portfolio to showcase projects & skills</li>
+                <li>Deployed using Netlify / GitHub Pages</li>
+            </ul>
+
+            <h3 class="resume-heding">Education</h3>
+            <p>●  Bachelor's Degree :- Bachelor of Business Administration in Computer Applications (2022 – 2025)</p>
+            <p>●  Python Full Stack Development :- Seven Mentor Institute, Pune
+                (2025 – 2026)</p>
+            <a href="resume.pdf" download class="btn">Download PDF Resume</a>
+            <br />
+        </div>
+    </section>
+    <section id="contact" class="contact">
+        <h2>Contact</h2>
+        <p>phone: +91 8689402411</p>
+        <p>Email: rahulpardeshi8669@email.com</p>
+        <p>GitHub: <a href="#">github.com/rahulpardeshi</a></p>
+        <p>LinkedIn: <a href="#">linkedin.com/in/rahulpardeshi</a></p>
+    </section>
+
+    <footer class="footer">
+  <div class="footer-container">
+
+    <div class="footer-section">
+      <h3>Rahul Pardeshi</h3>
+      <p>Python Full Stack Developer<br>
+         React | Django | MySQL</p>
+    </div>
+
+    <div class="footer-section">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Projects</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h4>Technologies</h4>
+      <ul>
+        <li>Python</li>
+        <li>Django</li>
+        <li>React</li>
+        <li>MySQL</li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h4>Contact</h4>
+      <p>Phone:- +91 8669402411</p>
+      <p>Email:- rahulpardeshi8669@email.com</p>
+      <p>Location: Pune, India</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2026 Rahul Pardeshi | All Rights Reserved
+  </div>
+</footer>
+
+
+</body>
+<script src="./script.js"></script>
+
+</html>
+
+<!-- ================= RESUME PAGE (resume.html) ================= -->
+<!-- Save below code as a separate file: resume.html -->
+<!-- <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rahul Pardeshi | Resume</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif
+        }
+
+        body {
+            background: #0f172a;
+            color: #e5e7eb;
+            line-height: 1.6
+        }
+
+        .container-resume {
+            max-width: 900px;
+            margin: auto;
+            padding: 40px 20px
+        }
+
+        .container-resume h1 {
+            font-size: 2.6rem;
+            color: #f97316
+        }
+
+        .container-resume h2 {
+            margin-top: 40px;
+            color: #f97316;
+            border-bottom: 2px solid #1f2937;
+            padding-bottom: 8px
+        }
+
+        .container-resume h3 {
+            margin-top: 15px
+        }
+
+        p,
+        li {
+            color: #cbd5f5
+        }
+
+        ul {
+            margin-left: 20px;
+            margin-top: 10px
+        }
+
+        .container-resume .top {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 20px
+        }
+
+        .container-resume .badge {
+            display: inline-block;
+            background: #020617;
+            padding: 6px 14px;
+            border-radius: 20px;
+            margin: 6px 6px 0 0
+        }
+
+        .container-resume .btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 12px 26px;
+            background: #f97316;
+            color: #020617;
+            font-weight: 600;
+            border-radius: 30px
+        }
+
+        .container-resume .back {
+            margin-top: 40px;
+            display: inline-block;
+            color: #f97316
+        }
+
+        @media(max-width:600px) {
+            h1 {
+                font-size: 2rem
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container-resume">
+        <div class="top">
+            <div>
+                <h1>Rahul Pardeshi</h1>
+                <p>Frontend Developer (React | JavaScript | HTML | CSS)</p>
+            </div>
+            <div>
+                <p>Email: rahul@email.com</p>
+                <p>GitHub: github.com/rahulpardeshi</p>
+                <p>LinkedIn: linkedin.com/in/rahulpardeshi</p>
+            </div>
+        </div>
+
+        <h2>Profile</h2>
+        <p>
+            Passionate frontend developer with hands-on experience in building responsive,
+            user-friendly web applications using modern technologies. Interested in working
+            with startups and learning through real-world projects.
+        </p>
+
+        <h2>Skills</h2>
+        <span class="badge">HTML5</span>
+        <span class="badge">CSS3</span>
+        <span class="badge">JavaScript (ES6+)</span>
+        <span class="badge">React.js</span>
+        <span class="badge">Bootstrap</span>
+        <span class="badge">Git & GitHub</span>
+
+        <h2>Projects</h2>
+        <h3>Movie Booking App (React)</h3>
+        <ul>
+            <li>Movie listing with booking modal</li>
+            <li>Seat selection (minimum 1), date & time picker</li>
+            <li>Built using React Hooks & Bootstrap</li>
+        </ul>
+
+        <h3>Netflix UI Clone</h3>
+        <ul>
+            <li>Netflix-style homepage UI</li>
+            <li>Responsive layout using HTML, CSS & JavaScript</li>
+        </ul>
+
+        <h3>Personal Portfolio Website</h3>
+        <ul>
+            <li>Modern portfolio to showcase projects & skills</li>
+            <li>Deployed using Netlify / GitHub Pages</li>
+        </ul>
+
+        <h2>Education</h2>
+        <p>Bachelor's Degree / Diploma (Add your details here)</p>
+
+        <a href="resume.pdf" download class="btn">Download PDF Resume</a>
+        <br />
+        <a href="index.html" class="back">← Back to Portfolio</a>
+    </div>
+</body>
+
+</html> -->
